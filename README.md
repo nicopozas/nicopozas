@@ -1,4 +1,5 @@
-![Banner](https://es.pinterest.com/pin/659847782920675889/)
+<img width="640" height="377" alt="620441286147397138" src="https://github.com/user-attachments/assets/bcb4efae-fbd5-4f68-a0ad-c77af38767f4" />
+
 
 <!--
 **nicopozas/nicopozas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
